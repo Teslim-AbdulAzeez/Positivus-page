@@ -1,0 +1,8 @@
+# Exclude Figma reference screenshots from public repository & GitHub Pages deployment
+design-reference/
+
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
